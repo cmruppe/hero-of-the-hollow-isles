@@ -1,0 +1,149 @@
+Strings/Violin Section/susVib/VlnEns_susVib_A2_v1.wav	1979216
+Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav	1890316
+Strings/Violin Section/susVib/VlnEns_susVib_B2_v1.wav	2314360
+Strings/Violin Section/susVib/VlnEns_susVib_B4_v1.wav	2056964
+Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav	2063320
+Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav	2061808
+Strings/Violin Section/susVib/VlnEns_susVib_D5_v1.wav	2116352
+Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav	2315540
+Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav	1585612
+Strings/Violin Section/susVib/VlnEns_susVib_G2_v1.wav	2341712
+Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav	2330236
+Strings/Cello Section/susvib/susvib_A2_v1_1.wav	2336738
+Strings/Cello Section/susvib/susvib_B1_v1_1.wav	2372492
+Strings/Cello Section/susvib/susvib_B3_v1_1.wav	1690082
+Strings/Cello Section/susvib/susvib_C3_v1_1.wav	2444174
+Strings/Cello Section/susvib/susvib_D2_v1_1.wav	2550956
+Strings/Cello Section/susvib/susvib_D4_v1_1.wav	2153228
+Strings/Cello Section/susvib/susvib_E3_v1_1.wav	2456672
+Strings/Cello Section/susvib/susvib_F2_v1_1.wav	2186012
+Strings/Cello Section/susvib/susvib_F4_v1_1.wav	1922948
+Strings/Cello Section/susvib/susvib_G3_v1_1.wav	2431598
+Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v1_rr1.wav	220926
+Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr1.wav	163490
+Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr1.wav	124886
+Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr1.wav	88054
+Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr1.wav	105914
+Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr1.wav	280306
+Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr1.wav	122870
+Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr1.wav	109318
+Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr1.wav	197422
+Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr1.wav	409242
+Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr1.wav	148766
+Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav	763418
+Strings/Cello Section/pizzT/pizzT_B1_v1_RR1.wav	890366
+Strings/Cello Section/pizzT/pizzT_C1_v1_RR1.wav	829634
+Strings/Cello Section/pizzT/pizzT_C3_v1_RR1.wav	704396
+Strings/Cello Section/pizzT/pizzT_D2_v1_RR1.wav	723014
+Strings/Cello Section/pizzT/pizzT_E1_v1_RR1.wav	842720
+Strings/Cello Section/pizzT/pizzT_E3_v1_RR1.wav	512792
+Strings/Cello Section/pizzT/pizzT_F2_v1_RR1.wav	662600
+Strings/Cello Section/pizzT/pizzT_G1_v1_RR1.wav	852008
+Strings/Violin Section/Spic/VlnEns_Spic_A2_v1_rr1.wav	327090
+Strings/Violin Section/Spic/VlnEns_Spic_A3_v1_rr1.wav	167582
+Strings/Violin Section/Spic/VlnEns_Spic_B2_v1_rr1.wav	115554
+Strings/Violin Section/Spic/VlnEns_Spic_B4_v1_rr1.wav	182342
+Strings/Violin Section/Spic/VlnEns_Spic_C4_v1_rr1.wav	130390
+Strings/Violin Section/Spic/VlnEns_Spic_D3_v1_rr1.wav	212730
+Strings/Violin Section/Spic/VlnEns_Spic_D5_v1_rr1.wav	107654
+Strings/Violin Section/Spic/VlnEns_Spic_E4_v1_rr1.wav	87666
+Strings/Violin Section/Spic/VlnEns_Spic_F#3_v1_rr1.wav	126294
+Strings/Violin Section/Spic/VlnEns_Spic_G2_v1_rr1.wav	544838
+Strings/Violin Section/Spic/VlnEns_Spic_G4_v1_rr1.wav	193166
+Strings/Harp/KSHarp_A2_mf.wav	2007670
+Strings/Harp/KSHarp_A4_mf.wav	2143618
+Strings/Harp/KSHarp_B1_mf.wav	2284022
+Strings/Harp/KSHarp_B3_mf.wav	1981130
+Strings/Harp/KSHarp_C3_mf.wav	1586172
+Strings/Harp/KSHarp_C5_mf.wav	1237142
+Strings/Harp/KSHarp_D2_mf.wav	1741118
+Strings/Harp/KSHarp_D4_mf.wav	1921690
+Strings/Harp/KSHarp_E3_mf.wav	2461138
+Strings/Harp/KSHarp_E5_mf.wav	1171586
+Strings/Harp/KSHarp_F2_mf.wav	3086590
+Strings/Harp/KSHarp_F4_mf.wav	1913498
+Strings/Harp/KSHarp_G3_mf.wav	1806874
+Strings/Harp/KSHarp_G5_mf.wav	1049778
+Brass/F Horn/sus/MOHorn_sus_A#1_v2_1.wav	2740036
+Brass/F Horn/sus/MOHorn_sus_A2_v2_1.wav	2542000
+Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav	2240888
+Brass/F Horn/sus/MOHorn_sus_D2_v2_1.wav	2583372
+Brass/F Horn/sus/MOHorn_sus_D4_v1_1.wav	1445100
+Brass/F Horn/sus/MOHorn_sus_F2_v2_1.wav	2558276
+Brass/F Horn/sus/MOHorn_sus_F4_v1_1.wav	1477536
+Brass/F Horn/sus/MOHorn_sus_G1_v2_1.wav	1300556
+Brass/Trumpet/sus/Sum_SHTrumpet_sus_A#3_v3_rr1.wav	1667240
+Brass/Trumpet/sus/Sum_SHTrumpet_sus_A2_v3_rr1.wav	1041256
+Brass/Trumpet/sus/Sum_SHTrumpet_sus_A4_v3_rr1.wav	1730412
+Brass/Trumpet/sus/Sum_SHTrumpet_sus_C3_v3_rr1.wav	1234136
+Brass/Trumpet/sus/Sum_SHTrumpet_sus_C5_v3_rr1.wav	1339832
+Brass/Trumpet/sus/Sum_SHTrumpet_sus_D#3_v3_rr1.wav	1654796
+Brass/Trumpet/sus/Sum_SHTrumpet_sus_D4_v3_rr1.wav	1422408
+Brass/Trumpet/sus/Sum_SHTrumpet_sus_F2_v3_rr1.wav	980856
+Brass/Trumpet/sus/Sum_SHTrumpet_sus_F4_v3_rr1.wav	1269372
+Brass/Trumpet/sus/Sum_SHTrumpet_sus_G3_v3_rr1.wav	1638452
+Brass/Tuba/sus/Tuba3_sus_A#0_v2_rr1_Mid.wav	1313980
+Brass/Tuba/sus/Tuba3_sus_A#1_v2_rr1_Mid.wav	1423172
+Brass/Tuba/sus/Tuba3_sus_A#2_v2_rr1_Mid.wav	1726720
+Brass/Tuba/sus/Tuba3_sus_D#1_v2_rr1_Mid.wav	1125736
+Brass/Tuba/sus/Tuba3_sus_D2_v2_rr1_Mid.wav	2161496
+Brass/Tuba/sus/Tuba3_sus_F1_v2_rr1_Mid.wav	1166700
+Brass/Tuba/sus/Tuba3_sus_F2_v2_rr1_Mid.wav	2065304
+Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav	2117124
+Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav	1942296
+Woodwinds/Flute/susvib/LDFlute_susvib_A5_v1_1.wav	1457676
+Woodwinds/Flute/susvib/LDFlute_susvib_C3_v1_1.wav	2088144
+Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav	2009832
+Woodwinds/Flute/susvib/LDFlute_susvib_C5_v1_1.wav	1930938
+Woodwinds/Flute/susvib/LDFlute_susvib_C6_v1_1.wav	1260120
+Woodwinds/Flute/susvib/LDFlute_susvib_E3_v1_1.wav	2802054
+Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav	2144718
+Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_1.wav	1586118
+Woodwinds/Oboe/Vib/Oboe_Vib_A#2_v1_Main.wav	1962784
+Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v1_Main.wav	1190800
+Woodwinds/Oboe/Vib/Oboe_Vib_A#4_v1_Main.wav	1238560
+Woodwinds/Oboe/Vib/Oboe_Vib_D3_v1_Main.wav	1717568
+Woodwinds/Oboe/Vib/Oboe_Vib_D4_v1_Main.wav	1215096
+Woodwinds/Oboe/Vib/Oboe_Vib_D5_v1_Main.wav	1183256
+Woodwinds/Oboe/Vib/Oboe_Vib_F3_v1_Main.wav	1141364
+Woodwinds/Oboe/Vib/Oboe_Vib_F4_v1_Main.wav	1465564
+Woodwinds/Oboe/Vib/Oboe_Vib_F5_v1_Main.wav	1278544
+Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v2_rr1_sum.wav	1909388
+Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v2_rr1_sum.wav	1791140
+Woodwinds/Clarinet/susLong/DCClar_susLong_A#4_v2_rr1_sum.wav	1823220
+Woodwinds/Clarinet/susLong/DCClar_susLong_D2_v2_rr1_sum.wav	1689164
+Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v2_rr1_sum.wav	1876188
+Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v2_rr1_sum.wav	2047596
+Woodwinds/Clarinet/susLong/DCClar_susLong_D5_v2_rr1_sum.wav	1772224
+Woodwinds/Clarinet/susLong/DCClar_susLong_F#5_v2_rr1_sum.wav	1252444
+Woodwinds/Clarinet/susLong/DCClar_susLong_F2_v2_rr1_sum.wav	1835164
+Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v2_rr1_sum.wav	2069572
+Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v2_rr1_sum.wav	2142808
+Woodwinds/Bassoon/vib/PSBassoon_A1_v2_1.wav	1386796
+Woodwinds/Bassoon/vib/PSBassoon_A2_v2_1.wav	1496068
+Woodwinds/Bassoon/vib/PSBassoon_A3_v2_1.wav	1510120
+Woodwinds/Bassoon/vib/PSBassoon_C2_v2_1.wav	1488964
+Woodwinds/Bassoon/vib/PSBassoon_C3_v2_1.wav	844128
+Woodwinds/Bassoon/vib/PSBassoon_C4_v2_1.wav	1436008
+Woodwinds/Bassoon/vib/PSBassoon_E3_v2_1.wav	1403260
+Woodwinds/Bassoon/vib/PSBassoon_G1_v2_1.wav	1425960
+Woodwinds/Bassoon/vib/PSBassoon_G2_v2_1.wav	1515148
+Woodwinds/Bassoon/vib/PSBassoon_G3_v2_1.wav	1461964
+Percussion/Timpani/Timpani1_Hit_v3_rr1_Sum.wav	1602676
+Percussion/Timpani/Timpani2_Hit_v3_rr1_Sum.wav	1895164
+Percussion/Timpani/Timpani3_Hit_v3_rr1_Sum.wav	1608252
+Percussion/Timpani/Timpani4_Hit_v3_rr1_Sum.wav	1012976
+Percussion/Timpani/Timpani5_Hit_v3_rr1_Sum.wav	1036528
+VSCO 1 Percussion/drums/snare/drum1/snare1_f_1.wav	193630
+VSCO 1 Percussion/drums/snare/drum1/snare1_mp_1.wav	135556
+VSCO 1 Percussion/varWood/Camo's Shaker/shake1.wav	39210
+VSCO 1 Percussion/varWood/Camo's Shaker/shake3.wav	51852
+Brass/Tenor Trombone/sus/tenortbn_sus_D#1_v2_1.wav	1166532
+Brass/Tenor Trombone/sus/tenortbn_sus_F1_v2_1.wav	1400820
+Brass/Tenor Trombone/sus/tenortbn_sus_A#1_v2_1.wav	1658240
+Brass/Tenor Trombone/sus/tenortbn_sus_D2_v2_1.wav	1733144
+Brass/Tenor Trombone/sus/tenortbn_sus_F2_v2_1.wav	1752628
+Brass/Tenor Trombone/sus/tenortbn_sus_C3_v2_1.wav	1612016
+Brass/Tenor Trombone/sus/tenortbn_sus_D#3_v2_1.wav	2429760
+Brass/Tenor Trombone/sus/tenortbn_sus_F3_v2_1.wav	2127892
+Percussion/BDrumNewhit_v6_rr1_Sum.wav	947896
